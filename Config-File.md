@@ -11,7 +11,7 @@ This wiki page will explain the fields in the `config_example.json`. Please fill
 * `db_credentials` **(dict)** -> Your PostgreSQL credentials for the bot the able to store data.
   - `user` **(string)** -> The user which owns the database. This is usually `postgres`.
   - `password` **(integer)** -> Password of the user specified above.
-  - `database` **[string]** -> Name of your database. If you haven't created one, a new database with the specified bot name will be automatically created.
+  - `database` **[string]** -> Name of your database. If you haven't created one, a new database with the specified name here will be automatically created.
   - `host` **(string)** -> Host IP of your database. If your database is installed locally, use `127.0.0.1`.
 
 ## Optional fields:
