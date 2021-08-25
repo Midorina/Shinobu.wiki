@@ -8,7 +8,7 @@ This wiki page will explain the fields in the `config_example.json`. Please fill
 
 * `ipc_port` **(integer)** -> The port that the `ipc.py` runs on. For example, if you are going to run your IPC with `python3 ipc.py --port 13337`, input `13337` to this field.
 
-* `db_credentials`**(dict)** -> Your PostgreSQL credentials for the bot the able to store data.
+* `db_credentials` **(dict)** -> Your PostgreSQL credentials for the bot the able to store data.
   - `user` **(string)** -> The user which owns the database. This is usually `postgres`.
   - `password` **(integer)** -> Password of the user specified above.
   - `database` **[string]** -> Name of your database. If you haven't created one, a new database with the specified bot name will be automatically created.
