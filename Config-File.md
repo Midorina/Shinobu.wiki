@@ -6,10 +6,13 @@ This wiki page will explain the fields in the `config_example.json`. Please fill
 ## Absolutely required fields:
 * `token` **(string)** -> Your bot's token, which can be acquired from https://discord.com/developers/applications.
 
-* `ipc_port` **(integer)** -> The port that the `ipc.py` runs on.
+* `ipc_port` **(integer)** -> The port that the `ipc.py` runs on. For example, if you are going to run your IPC with `python3 ipc.py --port 13337`, input `13337` to this field.
 
 * `db_credentials`**(dict)** -> Your PostgreSQL credentials for the bot the able to store data.
-
+  - `user` **(string)** -> The user which owns the database. This is usually `postgres`.
+  - `password` **(integer)** -> Password of the user specified above.
+  - `database` **[string]** -> Name of your database. If you haven't created one, a new database with the specified bot name will be automatically created.
+  - `host` **(string)** -> Host IP of your database. If your database is installed locally, use `127.0.0.1`.
 
 ## Optional fields:
 * `playing` **[string]** -> The playing status that will be shown when the bot is loaded up.
@@ -32,7 +35,7 @@ This wiki page will explain the fields in the `config_example.json`. Please fill
 On that page, paste `http://YOUR_IP:5000/dblwebhook` to the "Webhook URL" section and replace "YOUR_IP" with your IP.
 Additionally, enter a password to the "Authorization" section and click on "Save".
   - `post_guild_count` **(bool)** -> Whether you want the bot to automatically post guild count to Top.GG or not.
-  - `token` **(string)** -> On the page you opened, click on "Show Token" next to "Token for this bot:" and copy-paste that to here.
+  - `token` **(string)** -> On the page you opened, click on "Show Token" next to "Token for this bot:" and copy-paste that to this field.
   - `bot_id` **(id)** -> The ID of the bot which the token belongs to. This is useful when you use the credentials of another bot.
   - `webhook_auth` **(string)** -> Paste what you entered in the "Authorization" section on the website.
   - `webhook_port` **(integer)** -> This must be the same as the port used in the "Webhook URL" on the website. Above, we used `5000`.
@@ -46,15 +49,15 @@ Additionally, enter a password to the "Authorization" section and click on "Save
   - `identifier` **(string)**
   - `region` **(string)**
 
-* `spotify_credentials` **[dict]** -> SpotifyAPI credentials. Create an application on https://developer.spotify.com/dashboard/applications and use it's credentials here.
+* `spotify_credentials` **[dict]** -> SpotifyAPI credentials. Create an application on https://developer.spotify.com/dashboard/applications and paste its credentials to this field.
   - `client_id` **(string)** -> Your application's client ID.
   - `client_secret` **(string)** -> Your application's client secret.
 
-* `reddit_credentials` **[dict]** -> RedditAPI credentials. Create an application on https://www.reddit.com/prefs/apps and use it's credentials here.
+* `reddit_credentials` **[dict]** -> RedditAPI credentials. Create an application on https://www.reddit.com/prefs/apps and paste its credentials to this field.
   - `client_id` **(string)** -> Your application's client ID.
   - `client_secret` **(string)** -> Your application's client secret.
 
-* `blizzard_credentials` **[dict]** -> BlizzardAPI credentials. Create a client on https://develop.battle.net/access/clients and use it's credentials here.
+* `blizzard_credentials` **[dict]** -> BlizzardAPI credentials. Create a client on https://develop.battle.net/access/clients and paste its credentials to this field.
   - `client_id` **(string)** -> Your application's client ID.
   - `client_secret` **(string)** -> Your application's client secret.
 
@@ -66,5 +69,5 @@ Additionally, enter a password to the "Authorization" section and click on "Save
   - `username` **(string)** -> Your Danbooru username.
   - `api_key` **(string)** -> Your danbooru application's API key.
 
-* `currency_api_key` **[string]** -> Create an account and get a token from https://currencyapi.net/account and place it here. **Exchange features work without this,** so this is entirely optional.
+* `currency_api_key` **[string]** -> Create an account and get a token from https://currencyapi.net/account and place it to this field. **Exchange features work without this,** so this is entirely optional.
 
