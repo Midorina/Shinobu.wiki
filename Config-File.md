@@ -33,6 +33,7 @@ On that page, paste `http://YOUR_IP:5000/dblwebhook` to the "Webhook URL" sectio
 Additionally, enter a password to the "Authorization" section and click on "Save".
   - `post_guild_count` **(bool)** -> Whether you want the bot to automatically post guild count to Top.GG or not.
   - `token` **(string)** -> On the page you opened, click on "Show Token" next to "Token for this bot:" and copy-paste that to here.
+  - `bot_id` **(id)** -> The ID of the bot which the token belongs to. This is useful when you use the credentials of another bot.
   - `webhook_auth` **(string)** -> Paste what you entered in the "Authorization" section on the website.
   - `webhook_port` **(integer)** -> This must be the same as the port used in the "Webhook URL" on the website. Above, we used `5000`.
   - `webhook_path` **(string)** -> This must be the same as the path used in the "Webhook URL" on the website. Above, we used `/dblwebhook`.
@@ -63,7 +64,7 @@ Additionally, enter a password to the "Authorization" section and click on "Save
 
 * `danbooru_credentials` **[dict]** -> Your DanbooruAPI credentials. Go to https://danbooru.donmai.us/profile and click on "API Key" at the bottom for your credentials.
   - `username` **(string)** -> Your Danbooru username.
-  - `api_key` **(string) -> Your danbooru application's API key.
+  - `api_key` **(string)** -> Your danbooru application's API key.
 
 * `currency_api_key` **[string]** -> Create an account and get a token from https://currencyapi.net/account and place it here. **Exchange features work without this,** so this is entirely optional.
 
