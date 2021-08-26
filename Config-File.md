@@ -4,7 +4,7 @@ This wiki page will explain the fields in the `config_example.json`. Please fill
 **[integer]** -> Optional integer.
 
 ## Absolutely required fields:
-* `token` **(string)** -> Your bot's token, which can be acquired from https://discord.com/developers/applications.
+* `token` **(string)** -> Your bot's token, which can be acquired from https://discord.com/developers/applications. **Please make sure you have both the `Presence Intent` and `Server Members Intent` enabled.** 
 
 * `ipc_port` **(integer)** -> The port that the `ipc.py` runs on. For example, if you are going to run your IPC with `python3 ipc.py --port 13337`, input `13337` to this field.
 
