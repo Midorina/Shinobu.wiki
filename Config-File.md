@@ -36,7 +36,7 @@ On that page, paste `http://YOUR_IP:5000/dblwebhook` to the "Webhook URL" sectio
 Additionally, enter a password to the "Authorization" section and click on "Save".
   - `post_guild_count` **(bool)** -> Whether you want the bot to automatically post guild count to Top.GG or not.
   - `token` **(string)** -> On the page you opened, click on "Show Token" next to "Token for this bot:" and copy-paste that to this field.
-  - `bot_id` **(id)** -> The ID of the bot which the token belongs to. This is useful when you use the credentials of another bot.
+  - `bot_id` **(integer)** -> The ID of the bot which the token belongs to. This is useful when you use the credentials of another bot.
   - `webhook_auth` **(string)** -> Paste what you entered in the "Authorization" section on the website.
   - `webhook_port` **(integer)** -> This must be the same as the port used in the "Webhook URL" on the website. Above, we used `5000`.
   - `webhook_path` **(string)** -> This must be the same as the path used in the "Webhook URL" on the website. Above, we used `/dblwebhook`.
