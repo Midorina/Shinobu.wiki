@@ -44,7 +44,6 @@ Additionally, enter a password to the "Authorization" section and click on "Save
 * `lavalink_nodes` **List[dict]** -> Credentials of each Lavalink node. To set it up, install and configure a Lavalink node (check out https://github.com/freyacodes/Lavalink#server-configuration) and enter the credentials you entered in the `application.yml`.
   - `host` **(string)**
   - `port` **(integer)**
-  - `rest_uri` **(string)**
   - `password` **(string)**
   - `identifier` **(string)**
   - `region` **(string)**
